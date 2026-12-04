@@ -16,25 +16,35 @@ def calc_area(base, height):
 
 def main():
     # Get the base of the triangle from user
-    base_from_user = float(input("Enter the base of the triangle(m) : "))
+    base_from_usr_str = input("Enter the base of the triangle(m) : ")
 
     # Get the height of the triangle from user
-    height_from_user = float(input("Enter the height of the triangle(m) : "))
+    height_from_usr_str = input("Enter the height of the triangle(m) : ")
 
-    # Set a condition if user enter a negative height value
-    if height_from_user > 0:
+    try:
+        # cast the height value to a float
+        height_from_user = float(height_from_usr_str)
 
-        # Set a condition if user enter a negative base value
-        if base_from_user > 0:
+        # cast the height value to a float
+        base_from_user = float(base_from_usr_str)
 
-            # call function Calc_area ()
-            calc_area(base_from_user, height_from_user)
+        # Set a condition if user enter a negative height value
+        if height_from_user > 0:
+
+            # Set a condition if user enter a negative base value
+            if base_from_user > 0:
+
+                # call function Calc_area ()
+                calc_area(base_from_user, height_from_user)
+
+            else:
+                print("The base of the triangle must be greater than 0")
 
         else:
-            print("The base of the triangle must be greater than 0")
+            print("The height of the triangle must be greater than 0")
 
-    else:
-        print("The height of the triangle must be greater than 0")
+    except ValueError:
+        print("The base and height of the triangle have to be valid numbers")
 
 
 if __name__ == "__main__":
