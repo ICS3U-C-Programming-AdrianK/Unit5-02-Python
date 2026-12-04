@@ -11,7 +11,7 @@ def calc_area(base, height):
     area = (base * height) / 2
 
     # Display the area of the triangle to user
-    print(f"The are of this triangle is : {area}m²")
+    print(f"The area of this triangle is : {area}m²")
 
 
 def main():
