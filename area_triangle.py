@@ -31,10 +31,10 @@ def main():
             calc_area(base_from_user, height_from_user)
 
         else:
-            print("The base of the triangle has to be greater than 0")
+            print("The base of the triangle must be greater than 0")
 
     else:
-        print("The height of the triangle has to be greater than 0")
+        print("The height of the triangle must be greater than 0")
 
 
 if __name__ == "__main__":
